@@ -1,0 +1,22 @@
+ROHHAN WILBUR CALLEJO
+IT Professional | Web Developer | Aspiring Software Engineer
+Antique, Philippines
+
+PROFESSIONAL SUMMARY
+IT professional with a 5-year professional positioning statement. Replace this
+placeholder resume with an updated PDF or document that reflects verified
+experience, education, skills, projects, and achievements.
+
+SKILLS
+HTML5, CSS3, JavaScript, Java, Python, PHP, MySQL, Firebase,
+Visual Studio Code, Git, GitHub, Figma, XAMPP, Postman
+
+EXPERIENCE
+Add verified employment details here.
+
+EDUCATION
+Add verified degree, school, and academic year here.
+
+PROJECTS
+Add verified project names, descriptions, technologies, repository links,
+and live demonstrations here.

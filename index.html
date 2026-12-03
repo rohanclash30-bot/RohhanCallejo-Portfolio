@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Rohhan Wilbur Callejo - IT Professional and Web Developer">
+  <title>Rohhan Callejo | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <div class="sidebar-top">
+        <a class="brand" href="#" data-section="overview" aria-label="Go to overview">
+          <span class="brand-mark">RC</span>
+          <span class="brand-copy">
+            <strong>Rohhan Callejo</strong>
+            <small>IT Professional</small>
+          </span>
+        </a>
+        <button class="icon-button sidebar-close" id="sidebarClose" type="button" aria-label="Close menu">&times;</button>
+      </div>
+
+      <nav class="nav-list">
+        <button class="nav-item active" type="button" data-section="overview">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h6V4H4v9Zm0 7h6v-4H4v4Zm10 0h6v-9h-6v9Zm0-16v4h6V4h-6Z"/></svg>
+          <span>Overview</span>
+        </button>
+        <button class="nav-item" type="button" data-section="about">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2c-5.33 0-8 2.67-8 4v2h16v-2c0-1.33-2.67-4-8-4Z"/></svg>
+          <span>About Me</span>
+        </button>
+        <button class="nav-item" type="button" data-section="skills">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.4 16.6 4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4Zm5.2 0 4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4ZM13.6 5l-3.2 14h-2L11.6 5h2Z"/></svg>
+          <span>Skills</span>
+        </button>
+        <button class="nav-item" type="button" data-section="projects">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6h-8l-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2Zm0 12H4V8h16v10Z"/></svg>
+          <span>Projects</span>
+        </button>
+        <button class="nav-item" type="button" data-section="experience">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6h-4V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2H4a2 2 0 0 0-2 2v11h20V8a2 2 0 0 0-2-2ZM10 4h4v2h-4V4Zm10 15H4v-7h16v7Zm-9-5h2v3h-2v-3Z"/></svg>
+          <span>Experience</span>
+        </button>
+        <button class="nav-item" type="button" data-section="education">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 11 6-11 6L1 9l11-6Zm-7 9.3 7 3.8 7-3.8V17l-7 4-7-4v-4.7Z"/></svg>
+          <span>Education</span>
+        </button>
+        <button class="nav-item" type="button" data-section="certifications">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13a8 8 0 1 0-16 0 8 8 0 0 0 16 0Zm-8-6a6 6 0 1 1 0 12 6 6 0 0 1 0-12Zm-1 3h2v4l3 2-1 1.7-4-2.7V10Z"/></svg>
+          <span>Certifications</span>
+        </button>
+        <button class="nav-item" type="button" data-section="achievements">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2H6v3H2v3c0 3 2 5 5 5h1.2A6 6 0 0 0 11 15v3H7v2h10v-2h-4v-3a6 6 0 0 0 2.8-2H17c3 0 5-2 5-5V5h-4V2ZM4 8V7h2v3c0 1.1-.9 2-2 2V8Zm16 4c-1.1 0-2-.9-2-2V7h2v5Z"/></svg>
+          <span>Achievements</span>
+        </button>
+        <button class="nav-item" type="button" data-section="contact">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg>
+          <span>Contact</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="availability"><span></span> Available for opportunities</div>
+        <div class="social-links">
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">IN</a>
+        </div>
+      </div>
+    </aside>
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="menuButton" type="button" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6Zm0 5h18v2H3v-2Zm0 5h18v2H3v-2Z"/></svg>
+        </button>
+        <div class="topbar-title">
+          <span id="pageEyebrow">Dashboard</span>
+          <h1 id="pageTitle">Overview</h1>
+        </div>
+        <div class="topbar-actions">
+          <span class="location-chip">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5Z"/></svg>
+            Antique, PH
+          </span>
+          <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle light mode">
+            <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 15.5A8.5 8.5 0 0 1 8.5 3.4a9 9 0 1 0 12.1 12.1Z"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="content-panel" id="contentPanel" tabindex="-1"></div>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button class="modal-close icon-button" id="modalClose" type="button" aria-label="Close project details">&times;</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
