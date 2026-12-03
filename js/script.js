@@ -100,7 +100,7 @@ function overviewTemplate() {
         <div class="stat"><strong>5+</strong><span>Years Experience</span></div>
         <div class="stat"><strong>6</strong><span>Total Projects</span></div>
         <div class="stat"><strong>19+</strong><span>Technical Skills</span></div>
-        <div class="stat"><strong>--</strong><span>Certifications</span></div>
+        <div class="stat"><strong>6</strong><span>Certificates & Training</span></div>
       </section>
 
       <section class="card skills-preview" aria-label="Technical skills preview">
@@ -250,12 +250,66 @@ function educationTemplate() {
 }
 
 function certificationsTemplate() {
+  const certificates = [
+    {
+      title: "Design Like a Pro: The Core Principles Behind Great Web Design",
+      organization: "St. Anthony's College · ITE Seminar",
+      date: "September 30, 2025",
+      image: "good-web-design.png",
+      description: "Certificate of participation for the seminar held at St. Anthony's College Audio Visual Room."
+    },
+    {
+      title: "Emergency First Aid Training (8 hours)",
+      organization: "Save a Life Initiative · Disque Foundation",
+      date: "September 15, 2025",
+      image: "emergency-first-aid-training.png",
+      description: "Certificate of training completion for an 8-hour session at St. Anthony's College, San Jose, Antique."
+    },
+    {
+      title: "Capstone Project Presentation Techniques & Documentation Standards",
+      organization: "St. Anthony's College · ITE Seminar",
+      date: "November 15, 2025",
+      image: "capstone-presentation-seminar.png",
+      description: "Certificate of participation for the seminar held at St. Anthony's College Audio Visual Room."
+    },
+    {
+      title: "Mock Interview Workshop",
+      organization: "St. Anthony's College · ITE Seminar",
+      date: "November 14, 2025",
+      image: "mock-interview-workshop.jpg",
+      description: "Certificate of participation for the workshop held at St. Anthony's College Audio Visual Room."
+    },
+    {
+      title: "Professionalism and Work Ethics in the Tech Industry",
+      organization: "St. Anthony's College · ITE Seminar",
+      date: "September 19, 2025",
+      image: "professionalism-work-ethics.png",
+      description: "Certificate of participation for the seminar held at St. Anthony's College Audio Visual Room."
+    },
+    {
+      title: "Cybersecurity Frontlines: Understanding Digital Threats",
+      organization: "St. Anthony's College · ITE Seminar",
+      date: "Date not shown on certificate",
+      image: "cybersecurity-frontlines.png",
+      description: "Certificate of participation for the seminar held at St. Anthony's College Audio Visual Room."
+    }
+  ];
+
   return `
     <div class="inner-section"><div class="card page-card">
-      <div class="content-header"><div><h2>Certifications</h2><p>Professional certificates and credentials</p></div></div>
+      <div class="content-header"><div><h2>Certificates & Training</h2><p>Participation certificates and training completion records</p></div></div>
       <div class="cert-grid">
-        <article class="card detail-card"><h3>Certificate Title</h3><span class="muted">Issuing organization · Date</span><p>Certificate placeholder. Add the exact title, organization, date, image, and credential URL.</p><a class="project-link" href="#" aria-label="Credential placeholder">View Credential</a></article>
-        <article class="card detail-card"><h3>Certificate Title</h3><span class="muted">Issuing organization · Date</span><p>Certificate placeholder. This card is ready to be edited with your verified credentials.</p><a class="project-link" href="#" aria-label="Credential placeholder">View Credential</a></article>
+        ${certificates.map(certificate => `
+          <article class="card detail-card certificate-card">
+            <a class="certificate-preview" href="assets/images/certifications/${certificate.image}" target="_blank" rel="noopener" aria-label="Open full-size certificate: ${certificate.title}">
+              <img src="assets/images/certifications/${certificate.image}" alt="${certificate.title} certificate">
+            </a>
+            <h3>${certificate.title}</h3>
+            <span class="muted">${certificate.organization} · ${certificate.date}</span>
+            <p>${certificate.description}</p>
+            <a class="project-link" href="assets/images/certifications/${certificate.image}" target="_blank" rel="noopener">View Certificate</a>
+          </article>
+        `).join("")}
       </div>
     </div></div>`;
 }

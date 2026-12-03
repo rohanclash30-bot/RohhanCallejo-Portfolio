@@ -483,6 +483,9 @@ body.light .card { background: var(--card); }
 .detail-card h3 { margin: 0 0 7px; font-size: 13px; }
 .detail-card .muted { color: var(--muted); font-size: 10px; }
 .detail-card p { color: var(--muted); font-size: 10.5px; line-height: 1.65; }
+.certificate-card { min-width: 0; }
+.certificate-preview { display: block; margin-bottom: 12px; overflow: hidden; border: 1px solid var(--border); border-radius: 8px; background: #fff; }
+.certificate-preview img { display: block; width: 100%; aspect-ratio: 1.55; object-fit: contain; }
 
 .contact-grid { display: grid; grid-template-columns: 0.75fr 1.25fr; gap: 14px; }
 .contact-list { display: grid; gap: 8px; }
