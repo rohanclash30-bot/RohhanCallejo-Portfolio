@@ -405,13 +405,13 @@ function openProjectModal(project) {
   const modal = document.getElementById("projectModal");
   modal.hidden = false;
   document.getElementById("modalClose").focus();
-  document.body.style.overflow = "hidden";
+  updateScrollLock();
 }
 
 function closeProjectModal() {
   const modal = document.getElementById("projectModal");
   modal.hidden = true;
-  document.body.style.overflow = "";
+  updateScrollLock();
 }
 
 function validateContactForm(event) {
@@ -439,13 +439,19 @@ function validateContactForm(event) {
 function openMobileMenu() {
   sidebar.classList.add("open");
   sidebarOverlay.classList.add("open");
-  document.body.style.overflow = "hidden";
+  updateScrollLock();
 }
 
 function closeMobileMenu() {
   sidebar.classList.remove("open");
   sidebarOverlay.classList.remove("open");
-  if (window.innerWidth > 900) document.body.style.overflow = "";
+  updateScrollLock();
+}
+
+function updateScrollLock() {
+  const modalOpen = !document.getElementById("projectModal").hidden;
+  const mobileMenuOpen = sidebar.classList.contains("open") && window.innerWidth <= 900;
+  document.body.style.overflow = modalOpen || mobileMenuOpen ? "hidden" : "";
 }
 
 document.querySelectorAll(".nav-item").forEach(item => item.addEventListener("click", () => navigateTo(item.dataset.section)));
