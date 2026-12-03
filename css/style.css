@@ -274,15 +274,10 @@ body.light .card { background: var(--card); }
   width: 118px;
   height: 118px;
   flex: 0 0 118px;
-  display: grid;
-  place-items: center;
   border: 1px solid rgba(99, 102, 241, 0.28);
   border-radius: 50%;
-  background:
-    linear-gradient(145deg, rgba(99, 102, 241, 0.32), rgba(6, 182, 212, 0.1)),
-    var(--card-2);
-  color: #c7d2fe;
-  font: 800 38px "Manrope", sans-serif;
+  object-fit: cover;
+  object-position: center 32%;
   box-shadow: 0 12px 35px rgba(0, 0, 0, 0.17);
 }
 .profile-copy { position: relative; z-index: 1; min-width: 0; }

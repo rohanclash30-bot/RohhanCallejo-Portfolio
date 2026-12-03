@@ -81,7 +81,7 @@ function overviewTemplate() {
   return `
     <div class="overview-grid">
       <section class="card profile-card" aria-label="Profile summary">
-        <div class="avatar" role="img" aria-label="Rohhan Wilbur Callejo profile placeholder">RC</div>
+        <img class="avatar" src="assets/images/rohhan-callejo.png" alt="Rohhan Wilbur Callejo">
         <div class="profile-copy">
           <h2>Rohhan Wilbur Callejo</h2>
           <p class="profile-role">IT Professional | Web Developer</p>
