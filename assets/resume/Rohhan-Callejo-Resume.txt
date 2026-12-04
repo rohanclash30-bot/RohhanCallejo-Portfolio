@@ -1,22 +1,31 @@
 ROHHAN WILBUR CALLEJO
-IT Professional | Web Developer | Aspiring Software Engineer
+Information Technology Student | Learning Web Development
 Antique, Philippines
 
-PROFESSIONAL SUMMARY
-IT professional with a 5-year professional positioning statement. Replace this
-placeholder resume with an updated PDF or document that reflects verified
-experience, education, skills, projects, and achievements.
+CONTACT
+School email: callejorohhan@sac.edu.ph
+Personal email: rohanclash30@gmail.com
+GitHub: https://github.com/rohanclash30-bot
+Facebook: https://www.facebook.com/rohhanwilbur.callejo.1
 
-SKILLS
-HTML5, CSS3, JavaScript, Java, Python, PHP, MySQL, Firebase,
-Visual Studio Code, Git, GitHub, Figma, XAMPP, Postman
-
-EXPERIENCE
-Add verified employment details here.
+ABOUT
+I am an Information Technology student at Saint Anthony's College. I am learning
+to build basic websites and applications and use projects to practice and improve.
 
 EDUCATION
-Add verified degree, school, and academic year here.
+Information Technology studies
+Saint Anthony's College
+Currently studying
 
-PROJECTS
-Add verified project names, descriptions, technologies, repository links,
-and live demonstrations here.
+PROJECT
+FITZONE — A gym website project showcasing training programs, facilities, and
+membership information.
+Live site: https://fitzone-jet.vercel.app/
+
+LEARNING AND PRACTICE
+I am learning programming, web development, and application basics through study
+and hands-on practice.
+
+CERTIFICATES AND TRAINING
+Participation certificates and training completion records are listed on my
+portfolio website.

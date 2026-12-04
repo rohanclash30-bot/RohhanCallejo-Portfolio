@@ -48,8 +48,8 @@ function overviewTemplate() {
         <img class="avatar" src="assets/images/rohhan-callejo.png" alt="Rohhan Wilbur Callejo">
         <div class="profile-copy">
           <h2>Rohhan Wilbur Callejo</h2>
-          <p class="profile-role">IT Professional | Web Developer</p>
-          <p class="profile-intro">An aspiring software engineer focused on creating practical, responsive, and accessible digital experiences.</p>
+          <p class="profile-role">IT Student | Learning Web Development</p>
+          <p class="profile-intro">I'm learning to build basic websites and applications. I use each project as a chance to practice and improve.</p>
           <div class="profile-actions">
             <a class="button primary" href="assets/resume/Rohhan-Callejo-Resume.txt" download>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 9h-4V3H9v6H5l7 7 7-7ZM5 18v2h14v-2H5Z"/></svg>
@@ -60,29 +60,29 @@ function overviewTemplate() {
         </div>
       </section>
 
-      <section class="card stats-card" aria-label="Career statistics">
-        <div class="stat"><strong>5+</strong><span>Years Experience</span></div>
-        <div class="stat"><strong>1</strong><span>Total Projects</span></div>
-        <div class="stat"><strong>19+</strong><span>Technical Skills</span></div>
+      <section class="card stats-card" aria-label="Student portfolio highlights">
+        <div class="stat"><strong>Student</strong><span>Information Technology</span></div>
+        <div class="stat"><strong>1</strong><span>Web Project</span></div>
+        <div class="stat"><strong>Learning</strong><span>Web & App Development</span></div>
         <div class="stat"><strong>6</strong><span>Certificates & Training</span></div>
       </section>
 
       <section class="card skills-preview" aria-label="Technical skills preview">
         <div class="section-heading">
-          <h3>Technical Skills</h3>
+          <h3>What I'm Learning</h3>
           <button class="text-button" type="button" data-section="skills">View all</button>
         </div>
         <div class="skill-preview-grid">
-          <div class="skill-preview"><strong>Languages</strong><span>Java, Python, JavaScript, PHP</span></div>
-          <div class="skill-preview"><strong>Frontend</strong><span>HTML, CSS, JavaScript, Responsive UI</span></div>
-          <div class="skill-preview"><strong>Backend</strong><span>PHP, REST APIs</span></div>
-          <div class="skill-preview"><strong>Database</strong><span>MySQL, Firebase</span></div>
+          <div class="skill-preview"><strong>Programming</strong><span>Java, Python, JavaScript, PHP</span></div>
+          <div class="skill-preview"><strong>Web Basics</strong><span>HTML, CSS, responsive pages</span></div>
+          <div class="skill-preview"><strong>Applications</strong><span>Basic app development</span></div>
+          <div class="skill-preview"><strong>Databases</strong><span>MySQL, Firebase</span></div>
           <div class="skill-preview"><strong>Tools</strong><span>VS Code, Git, Figma, Postman</span></div>
         </div>
       </section>
 
       <section class="card quick-info" aria-label="Additional dashboard information">
-        <button class="quick-item" type="button" data-section="experience"><span>Experience</span><strong>Professional profile</strong></button>
+        <button class="quick-item" type="button" data-section="experience"><span>Experience</span><strong>Learning & practice</strong></button>
         <button class="quick-item" type="button" data-section="education"><span>Education</span><strong>Academic background</strong></button>
         <button class="quick-item" type="button" data-section="certifications"><span>Credentials</span><strong>Certifications</strong></button>
         <button class="quick-item" type="button" data-section="contact"><span>Contact</span><strong>Let's connect</strong></button>
@@ -114,15 +114,15 @@ function aboutTemplate() {
   return `
     <div class="inner-section">
       <div class="card page-card">
-        <div class="content-header"><div><h2>About Me</h2><p>My technical background and professional direction</p></div></div>
+        <div class="content-header"><div><h2>About Me</h2><p>What I'm learning and working toward</p></div></div>
         <div class="about-grid">
           <section class="about-copy">
-            <p>I am Rohhan Wilbur Callejo, an IT professional and aspiring software engineer based in Antique, Philippines. I enjoy turning ideas into practical applications and continuously improving how people interact with technology.</p>
-            <p>My interests include web development, responsive interface design, database-backed applications, and learning modern software engineering practices. I value clean structure, usability, reliability, and maintainable code.</p>
+            <p>I'm Rohhan Wilbur Callejo, an Information Technology student at Saint Anthony's College in Antique, Philippines. I'm learning to build basic websites and applications and still growing my skills through practice.</p>
+            <p>Right now, I'm focusing on the fundamentals: making simple pages, adding straightforward interactions, and learning how applications work. I try to stay open to feedback and improve one project at a time.</p>
           </section>
           <section>
-            <div class="info-block"><h3>Career Objectives</h3><ul class="check-list"><li>Build useful, accessible, and high-quality software.</li><li>Grow as a professional web and software developer.</li><li>Collaborate with teams that solve real-world problems.</li></ul></div>
-            <div class="info-block" style="margin-top:12px"><h3>Professional Strengths</h3><ul class="check-list"><li>Continuous learner</li><li>Detail-oriented</li><li>Adaptable problem solver</li></ul></div>
+            <div class="info-block"><h3>What I'm Working Toward</h3><ul class="check-list"><li>Build a stronger foundation in web and app development.</li><li>Practice by making small, useful projects.</li><li>Learn from feedback and keep improving.</li></ul></div>
+            <div class="info-block" style="margin-top:12px"><h3>How I Like to Learn</h3><ul class="check-list"><li>Stay curious and ask questions.</li><li>Try things out and learn from mistakes.</li><li>Take projects one step at a time.</li></ul></div>
           </section>
         </div>
       </div>
@@ -131,20 +131,20 @@ function aboutTemplate() {
 
 function skillsTemplate() {
   const categories = [
-    ["Programming Languages", [["Java", 75], ["Python", 70], ["JavaScript", 82], ["PHP", 78], ["HTML5", 90], ["CSS3", 88]]],
-    ["Frontend Development", [["HTML", 90], ["CSS", 88], ["JavaScript", 82], ["Responsive Web Design", 86]]],
-    ["Backend & Database", [["PHP", 78], ["REST API Fundamentals", 72], ["MySQL", 80], ["Firebase", 68]]],
-    ["Development Tools", [["Visual Studio Code", 92], ["Git", 82], ["GitHub", 84], ["Figma", 74], ["XAMPP", 76], ["Postman", 70]]]
+    ["Programming", ["Java", "Python", "JavaScript", "PHP"]],
+    ["Web Basics", ["HTML5", "CSS3", "Responsive Web Design"]],
+    ["Applications & Databases", ["Basic Application Development", "REST API Fundamentals", "MySQL", "Firebase"]],
+    ["Tools I've Used", ["Visual Studio Code", "Git", "GitHub", "Figma", "XAMPP", "Postman"]]
   ];
   return `
     <div class="inner-section">
       <div class="card page-card">
-        <div class="content-header"><div><h2>Skills & Technologies</h2><p>Core tools and technologies in my development toolkit</p></div></div>
+        <div class="content-header"><div><h2>Skills & Technologies</h2><p>Tools and topics I'm learning and practicing</p></div></div>
         <div class="skill-category-grid">
           ${categories.map(([title, skills]) => `
             <section class="card skill-category">
               <h3>${title}</h3>
-              ${skills.map(([name, value]) => `<div class="skill-item"><div class="skill-item-head"><span>${name}</span><span>${value}%</span></div><div class="skill-track"><span style="width:${value}%"></span></div></div>`).join("")}
+              <div class="skill-tags">${skills.map(skill => `<span class="skill-chip">${skill}</span>`).join("")}</div>
             </section>
           `).join("")}
         </div>
@@ -193,10 +193,9 @@ function experienceTemplate() {
   return `
     <div class="inner-section">
       <div class="card page-card">
-        <div class="content-header"><div><h2>Experience</h2><p>Professional experience timeline</p></div></div>
+        <div class="content-header"><div><h2>Learning & Practice</h2><p>My experience as an IT student</p></div></div>
         <div class="timeline">
-          <article class="card timeline-item"><div class="timeline-meta"><div><h3>IT Professional / Web Developer</h3><span>Company Name — Editable Placeholder</span></div><span>Present</span></div><p>Add verified responsibilities, accomplishments, and role duration here. Do not include fabricated employment details.</p><div class="tech-row"><span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span></div></article>
-          <article class="card timeline-item"><div class="timeline-meta"><div><h3>Previous Role</h3><span>Organization Name — Editable Placeholder</span></div><span>Duration</span></div><p>Replace this entry with actual experience, responsibilities, technologies, and outcomes once available.</p></article>
+          <article class="card timeline-item"><div class="timeline-meta"><div><h3>Basic Web & App Development</h3><span>Student projects and practice</span></div><span>Currently learning</span></div><p>I'm learning to make basic websites and applications. My experience so far comes from studying and hands-on practice, not from a professional IT job.</p><div class="tech-row"><span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span></div></article>
         </div>
       </div>
     </div>`;
@@ -205,10 +204,9 @@ function experienceTemplate() {
 function educationTemplate() {
   return `
     <div class="inner-section"><div class="card page-card">
-      <div class="content-header"><div><h2>Education</h2><p>Academic background and relevant learning</p></div></div>
-      <div class="education-grid">
-        <article class="card detail-card"><h3>Degree / Program Name</h3><span class="muted">School Name</span><p><strong>Academic Year:</strong> Editable placeholder<br><strong>Relevant coursework:</strong> Web development, programming, databases, and software engineering fundamentals.<br><strong>Achievements:</strong> Add verified academic achievements here.</p></article>
-        <article class="card detail-card"><h3>Additional Training</h3><span class="muted">Institution or platform</span><p>List completed courses or training programs here once verified. Include technologies learned and completion dates.</p></article>
+      <div class="content-header"><div><h2>Education</h2><p>What I'm studying</p></div></div>
+      <div class="education-grid single-entry">
+        <article class="card detail-card"><h3>Information Technology Student</h3><span class="muted">Saint Anthony's College</span><p>Currently studying Information Technology. I'm learning programming, web development, and the basics of building applications.</p></article>
       </div>
     </div></div>`;
 }
@@ -281,23 +279,21 @@ function certificationsTemplate() {
 function achievementsTemplate() {
   return `
     <div class="inner-section"><div class="card page-card">
-      <div class="content-header"><div><h2>Achievements</h2><p>Technical accomplishments and recognitions</p></div></div>
-      <div class="achievement-grid">
-        <article class="card detail-card"><h3>Academic Project Achievement</h3><span class="muted">Project or institution</span><p>Add a verified project accomplishment, award, recognition, or technical milestone here.</p></article>
-        <article class="card detail-card"><h3>Technical Accomplishment</h3><span class="muted">Community or organization</span><p>Add specific outcomes and evidence only. This is an editable placeholder.</p></article>
-      </div>
+      <div class="content-header"><div><h2>Achievements & Learning</h2><p>A few things I've been working on</p></div></div>
+      <article class="card detail-card"><h3>Learning Through Projects</h3><span class="muted">Web development practice</span><p>I'm practicing by working on basic web projects like FITZONE. I also attend seminars and training as I continue learning.</p></article>
     </div></div>`;
 }
 
 function contactTemplate() {
   return `
     <div class="inner-section"><div class="card page-card">
-      <div class="content-header"><div><h2>Contact</h2><p>Connect with me for opportunities and collaboration</p></div></div>
+      <div class="content-header"><div><h2>Contact</h2><p>Feel free to reach out. I'm happy to connect and keep learning.</p></div></div>
       <div class="contact-grid">
         <aside class="contact-list">
-          <div class="card contact-item"><div class="contact-item-icon">@</div><div><strong>Email</strong><span>your-email@example.com</span></div></div>
-          <a class="card contact-item" href="https://github.com/" target="_blank" rel="noopener"><div class="contact-item-icon">GH</div><div><strong>GitHub</strong><span>github.com/your-profile</span></div></a>
-          <a class="card contact-item" href="https://linkedin.com/" target="_blank" rel="noopener"><div class="contact-item-icon">IN</div><div><strong>LinkedIn</strong><span>linkedin.com/in/your-profile</span></div></a>
+          <a class="card contact-item" href="mailto:callejorohhan@sac.edu.ph"><div class="contact-item-icon">@</div><div><strong>Email</strong><span>callejorohhan@sac.edu.ph</span></div></a>
+          <a class="card contact-item" href="https://github.com/rohanclash30-bot" target="_blank" rel="noopener"><div class="contact-item-icon">GH</div><div><strong>GitHub</strong><span>github.com/rohanclash30-bot</span></div></a>
+          <a class="card contact-item" href="https://www.facebook.com/rohhanwilbur.callejo.1" target="_blank" rel="noopener"><div class="contact-item-icon">FB</div><div><strong>Facebook</strong><span>facebook.com/rohhanwilbur.callejo.1</span></div></a>
+          <a class="card contact-item" href="mailto:rohanclash30@gmail.com"><div class="contact-item-icon">@</div><div><strong>Personal Email</strong><span>rohanclash30@gmail.com</span></div></a>
           <div class="card contact-item"><div class="contact-item-icon">PH</div><div><strong>Location</strong><span>Antique, Philippines</span></div></div>
         </aside>
         <form class="contact-form" id="contactForm" novalidate>
