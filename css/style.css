@@ -42,12 +42,32 @@ body {
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 
+body::before {
+  content: "";
+  position: fixed;
+  inset: -35%;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 28% 32%, rgba(99, 102, 241, 0.17), transparent 30%),
+    radial-gradient(ellipse at 72% 68%, rgba(6, 182, 212, 0.12), transparent 32%);
+  filter: blur(38px);
+  animation: ambient-drift 22s ease-in-out infinite alternate;
+}
+
+body.light::before { opacity: 0.5; }
+
+@keyframes ambient-drift {
+  from { transform: translate3d(-2%, -1%, 0) scale(1); }
+  to { transform: translate3d(2%, 1.5%, 0) scale(1.08); }
+}
+
 button, input, textarea, select { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
 a { color: inherit; text-decoration: none; }
 svg { width: 20px; height: 20px; fill: currentColor; }
 
-.app-shell { height: 100vh; }
+.app-shell { position: relative; z-index: 1; height: 100vh; }
 
 .sidebar {
   position: fixed;
@@ -269,6 +289,12 @@ body.light .card { background: var(--card); }
   border-radius: 50%;
   background: rgba(99, 102, 241, 0.12);
   filter: blur(2px);
+  animation: profile-glow 8s ease-in-out infinite alternate;
+}
+
+@keyframes profile-glow {
+  from { opacity: 0.45; transform: translate3d(-8px, 8px, 0) scale(0.9); }
+  to { opacity: 1; transform: translate3d(10px, -10px, 0) scale(1.12); }
 }
 .avatar {
   width: 118px;
@@ -415,6 +441,8 @@ body.light .card { background: var(--card); }
 .project-thumb::after { content: "</>"; position: absolute; color: var(--text); font: 800 12px "Manrope", sans-serif; }
 .project-thumb.has-image::before, .project-thumb.has-image::after { display: none; }
 .project-thumb.has-image .project-thumbnail-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: left center; }
+.project-mini .project-thumbnail-image, .project-card .project-thumbnail-image { transition: transform 0.55s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.project-mini:hover .project-thumbnail-image, .project-card:hover .project-thumbnail-image { transform: scale(1.04); }
 .modal-project-thumb { height: 170px; margin-bottom: 16px; border-radius: 10px; }
 .project-mini:nth-child(2) .project-thumb { background: linear-gradient(135deg, rgba(6, 182, 212, 0.15), rgba(99, 102, 241, 0.22)); }
 .project-mini:nth-child(3) .project-thumb { background: linear-gradient(135deg, rgba(168, 85, 247, 0.16), rgba(99, 102, 241, 0.18)); }
@@ -563,10 +591,14 @@ body.light .card { background: var(--card); }
 .modal-close { position: absolute; right: 12px; top: 12px; z-index: 2; }
 .modal-card h2 { margin: 0 42px 8px 0; font: 800 20px "Manrope", sans-serif; }
 .modal-card p { color: var(--muted); font-size: 11px; line-height: 1.65; }
-.modal-card p.project-attribution { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--border); }
-.modal-card p.project-attribution strong { color: var(--text); }
 
 .sidebar-overlay { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  body::before, .profile-card::after { animation: none; }
+  .project-mini .project-thumbnail-image, .project-card .project-thumbnail-image { transition: none; }
+  .project-mini:hover .project-thumbnail-image, .project-card:hover .project-thumbnail-image { transform: none; }
+}
 
 @media (max-height: 760px) and (min-width: 901px) {
   :root { --topbar-height: 62px; }
