@@ -14,7 +14,7 @@ const projects = [
     thumbnailAlt: "Screenshot of the FITZONE website homepage",
     demo: "https://fitzone-jet.vercel.app/",
     demoLabel: "Visit Website",
-    details: "A fitness website introducing FITZONE's mission, training programs, facilities, and membership options."
+    details: "FITZONE is a multi-section gym website designed to introduce a fitness brand and help visitors explore its programs and facilities. It presents training options such as muscle building, cardio, functional training, and beginner workouts; highlights training spaces and equipment; and includes trainer profiles, membership tiers, fitness articles, FAQs, and calls to action for visitors to explore joining or contact the gym. Trainer profiles, membership prices, and testimonial text are labeled as sample content on the site, so they should not be read as verified information about a real gym."
   },
   {
     title: "REBADULLA",
@@ -25,7 +25,7 @@ const projects = [
     thumbnailAlt: "Screenshot of the REBADULLA animal care clinic homepage",
     demo: "https://rebadulla.vercel.app/#home",
     demoLabel: "Visit Website",
-    details: "A website for an animal care and veterinary clinic, with information about its services, veterinarians, pet care, and appointment requests."
+    details: "REBADULLA is a multi-section animal care and veterinary clinic website that introduces the clinic and its approach to compassionate pet care. Visitors can explore service categories such as consultations, vaccinations, deworming, grooming, dental care, laboratory examinations, surgery, and emergency assistance, as well as veterinarian profiles, a pet-care guide, gallery, FAQs, and contact information. Its appointment form is a request only, not a confirmed booking; service availability is subject to the clinic. Some profile, contact, and testimonial content is labeled as sample information."
   }
 ];
 
@@ -370,6 +370,7 @@ function openProjectModal(project) {
     <h2 id="modalTitle">${project.title}</h2>
     <div class="tech-row">${projectTags(project)}</div>
     <p>${project.details}</p>
+    <p class="project-attribution"><strong>Course subjects:</strong> WS101 and WS102<br><strong>Instructor:</strong> Mr. John Rey Alarcon</p>
     <div class="project-card-actions">
       <div class="link-row">
         ${project.github ? `<a class="project-link" href="${project.github}" target="_blank" rel="noopener">GitHub Repository</a>` : ""}

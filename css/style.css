@@ -563,6 +563,8 @@ body.light .card { background: var(--card); }
 .modal-close { position: absolute; right: 12px; top: 12px; z-index: 2; }
 .modal-card h2 { margin: 0 42px 8px 0; font: 800 20px "Manrope", sans-serif; }
 .modal-card p { color: var(--muted); font-size: 11px; line-height: 1.65; }
+.modal-card p.project-attribution { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--border); }
+.modal-card p.project-attribution strong { color: var(--text); }
 
 .sidebar-overlay { display: none; }
 
