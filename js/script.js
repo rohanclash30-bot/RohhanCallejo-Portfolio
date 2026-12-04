@@ -6,6 +6,15 @@ const sidebarOverlay = document.getElementById("sidebarOverlay");
 
 const projects = [
   {
+    title: "FITZONE",
+    category: "Web Development",
+    description: "A gym website showcasing FITZONE's training programs, facilities, and membership information.",
+    technologies: ["Web Design", "Fitness"],
+    demo: "https://fitzone-jet.vercel.app/",
+    demoLabel: "Visit Website",
+    details: "A fitness website introducing FITZONE's mission, training programs, facilities, and membership options."
+  },
+  {
     title: "Portfolio Dashboard",
     category: "Web Development",
     description: "A responsive one-screen portfolio dashboard built with semantic HTML, modern CSS, and vanilla JavaScript.",
@@ -98,7 +107,7 @@ function overviewTemplate() {
 
       <section class="card stats-card" aria-label="Career statistics">
         <div class="stat"><strong>5+</strong><span>Years Experience</span></div>
-        <div class="stat"><strong>6</strong><span>Total Projects</span></div>
+        <div class="stat"><strong>7</strong><span>Total Projects</span></div>
         <div class="stat"><strong>19+</strong><span>Technical Skills</span></div>
         <div class="stat"><strong>6</strong><span>Certificates & Training</span></div>
       </section>
@@ -195,7 +204,7 @@ function projectsTemplate(filter = "All Projects") {
     <div class="inner-section">
       <div class="card page-card">
         <div class="content-header">
-          <div><h2>Projects</h2><p>Selected academic and personal project concepts</p></div>
+          <div><h2>Projects</h2><p>Selected personal and academic projects</p></div>
           <div class="filter-bar" role="group" aria-label="Project filters">
             ${filters.map(item => `<button class="filter-button ${item === filter ? "active" : ""}" type="button" data-filter="${item}">${item}</button>`).join("")}
           </div>
@@ -213,8 +222,8 @@ function projectsTemplate(filter = "All Projects") {
                   <div class="project-card-actions">
                     <button class="text-button" type="button" data-project="${index}">View Details</button>
                     <div class="link-row">
-                      <a class="project-link" href="${project.github}" target="_blank" rel="noopener">GitHub</a>
-                      <a class="project-link" href="${project.demo}" ${project.demo === "#" ? 'aria-label="Live demo placeholder"' : 'target="_blank" rel="noopener"'}>Live Demo</a>
+                      ${project.github ? `<a class="project-link" href="${project.github}" target="_blank" rel="noopener">GitHub</a>` : ""}
+                      <a class="project-link" href="${project.demo}" ${project.demo === "#" ? 'aria-label="Live demo placeholder"' : 'target="_blank" rel="noopener"'}>${project.demoLabel || "Live Demo"}</a>
                     </div>
                   </div>
                 </div>
@@ -400,7 +409,10 @@ function openProjectModal(project) {
     <div class="tech-row">${projectTags(project)}</div>
     <p>${project.details}</p>
     <div class="project-card-actions">
-      <div class="link-row"><a class="project-link" href="${project.github}" target="_blank" rel="noopener">GitHub Repository</a><a class="project-link" href="${project.demo}" ${project.demo === "#" ? 'aria-label="Live demo placeholder"' : 'target="_blank" rel="noopener"'}>Live Demo</a></div>
+      <div class="link-row">
+        ${project.github ? `<a class="project-link" href="${project.github}" target="_blank" rel="noopener">GitHub Repository</a>` : ""}
+        <a class="project-link" href="${project.demo}" ${project.demo === "#" ? 'aria-label="Live demo placeholder"' : 'target="_blank" rel="noopener"'}>${project.demoLabel || "Live Demo"}</a>
+      </div>
     </div>`;
   const modal = document.getElementById("projectModal");
   modal.hidden = false;
