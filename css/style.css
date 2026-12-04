@@ -419,6 +419,14 @@ body.light .card { background: var(--card); }
 .project-mini-copy { min-width: 0; padding: 8px 9px; }
 .project-mini-copy h4 { margin: 0 0 3px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 10px; }
 .project-mini-copy p { margin: 0 0 5px; overflow: hidden; color: var(--muted); font-size: 7.5px; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.project-preview-grid.single-project { grid-template-columns: minmax(0, 1fr); }
+.project-preview-grid.single-project .project-mini { grid-template-columns: minmax(180px, 0.65fr) minmax(0, 1fr); grid-template-rows: 1fr; }
+.project-preview-grid.single-project .project-thumb { background: linear-gradient(135deg, #102a24, #1b3d33); }
+.project-preview-grid.single-project .project-thumb::after { content: "FITZONE"; color: #f0fdf4; font-size: 22px; letter-spacing: 0.12em; }
+.project-preview-grid.single-project .project-mini-copy { display: flex; flex-direction: column; justify-content: center; padding: 14px 18px; }
+.project-preview-grid.single-project .project-mini-copy h4 { font-size: 17px; }
+.project-preview-grid.single-project .project-mini-copy p { font-size: 10px; -webkit-line-clamp: 3; }
+.project-preview-grid.single-project .tech-tag { font-size: 8px; }
 .tech-row { display: flex; flex-wrap: wrap; gap: 4px; }
 .tech-tag { padding: 3px 5px; border-radius: 5px; background: rgba(99, 102, 241, 0.12); color: #a5b4fc; font-size: 6.5px; font-weight: 800; }
 
@@ -458,9 +466,14 @@ body.light .card { background: var(--card); }
 }
 .filter-button.active { border-color: var(--primary); background: rgba(99,102,241,.14); color: #c7d2fe; }
 .project-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.project-gallery.single-project { grid-template-columns: minmax(0, 1fr); }
 .project-card { overflow: hidden; transition: 0.18s ease; }
 .project-card:hover { transform: translateY(-3px); border-color: rgba(99,102,241,.35); }
 .project-card .project-thumb { height: 128px; }
+.project-card.featured-project { display: grid; grid-template-columns: minmax(220px, 0.7fr) minmax(0, 1fr); }
+.project-card.featured-project .project-thumb { height: auto; min-height: 220px; background: linear-gradient(135deg, #102a24, #1b3d33); }
+.project-card.featured-project .project-thumb::after { content: "FITZONE"; color: #f0fdf4; font-size: 24px; letter-spacing: 0.12em; }
+.project-card.featured-project .project-card-body { align-self: center; padding: 20px; }
 .project-card-body { padding: 13px; }
 .project-card-body h3 { margin: 0 0 6px; font-size: 13px; }
 .project-card-body p { min-height: 36px; margin: 0 0 9px; color: var(--muted); font-size: 10px; line-height: 1.5; }
@@ -605,11 +618,14 @@ body.light .card { background: var(--card); }
   .project-preview-grid { height: auto; grid-template-columns: repeat(2, 1fr); }
   .project-mini { height: 170px; }
   .project-mini:last-child { display: grid; }
+  .project-preview-grid.single-project .project-mini { grid-template-columns: minmax(0, 0.7fr) minmax(0, 1fr); }
   .about-grid, .contact-grid { grid-template-columns: 1fr; }
   .skill-category-grid, .education-grid, .cert-grid, .achievement-grid { grid-template-columns: 1fr; }
   .project-gallery { grid-template-columns: 1fr; }
   .content-header { align-items: flex-start; flex-direction: column; gap: 10px; }
   .project-card .project-thumb { height: 150px; }
+  .project-card.featured-project { display: block; }
+  .project-card.featured-project .project-thumb { height: 150px; min-height: 0; }
   .timeline-meta { flex-direction: column; }
 }
 

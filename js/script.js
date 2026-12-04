@@ -13,60 +13,6 @@ const projects = [
     demo: "https://fitzone-jet.vercel.app/",
     demoLabel: "Visit Website",
     details: "A fitness website introducing FITZONE's mission, training programs, facilities, and membership options."
-  },
-  {
-    title: "Portfolio Dashboard",
-    category: "Web Development",
-    description: "A responsive one-screen portfolio dashboard built with semantic HTML, modern CSS, and vanilla JavaScript.",
-    technologies: ["HTML5", "CSS3", "JavaScript"],
-    github: "https://github.com/",
-    demo: "#",
-    details: "An app-style personal portfolio with dynamic section switching, theme controls, project filtering, and responsive navigation."
-  },
-  {
-    title: "Campus Services App",
-    category: "Mobile Development",
-    description: "Academic mobile concept for organizing campus announcements, services, and student information.",
-    technologies: ["Java", "Firebase"],
-    github: "https://github.com/",
-    demo: "#",
-    details: "Editable academic project placeholder. Final features can include authentication, announcements, and real-time records."
-  },
-  {
-    title: "Student Insights",
-    category: "Artificial Intelligence",
-    description: "Concept project exploring simple data analysis and prediction workflows for academic information.",
-    technologies: ["Python", "Data"],
-    github: "https://github.com/",
-    demo: "#",
-    details: "Editable AI project placeholder. Add documented datasets, model details, screenshots, and evaluation results."
-  },
-  {
-    title: "Admin UI Concept",
-    category: "UI/UX Design",
-    description: "A clean administrative interface focusing on information hierarchy, accessibility, and reusable components.",
-    technologies: ["Figma", "CSS"],
-    github: "https://github.com/",
-    demo: "#",
-    details: "A user-interface concept prepared in Figma and implemented as a responsive web prototype."
-  },
-  {
-    title: "Library Management",
-    category: "Academic Projects",
-    description: "An academic information system concept for organizing books, borrowing, and student records.",
-    technologies: ["PHP", "MySQL"],
-    github: "https://github.com/",
-    demo: "#",
-    details: "Editable placeholder for an academic project. Include the real scope, database design, and final repository."
-  },
-  {
-    title: "Business Landing Page",
-    category: "Web Development",
-    description: "A modern, conversion-focused responsive website for a small business or professional service.",
-    technologies: ["HTML", "CSS", "JavaScript"],
-    github: "https://github.com/",
-    demo: "#",
-    details: "A fast static landing page with clear calls to action, responsive layouts, and lightweight interactions."
   }
 ];
 
@@ -107,7 +53,7 @@ function overviewTemplate() {
 
       <section class="card stats-card" aria-label="Career statistics">
         <div class="stat"><strong>5+</strong><span>Years Experience</span></div>
-        <div class="stat"><strong>7</strong><span>Total Projects</span></div>
+        <div class="stat"><strong>1</strong><span>Total Projects</span></div>
         <div class="stat"><strong>19+</strong><span>Technical Skills</span></div>
         <div class="stat"><strong>6</strong><span>Certificates & Training</span></div>
       </section>
@@ -135,10 +81,10 @@ function overviewTemplate() {
 
       <section class="card projects-preview" aria-label="Featured projects">
         <div class="section-heading">
-          <h3>Featured Projects</h3>
-          <button class="text-button" type="button" data-section="projects">View all projects</button>
+          <h3>Featured Project</h3>
+          <a class="text-button" href="https://fitzone-jet.vercel.app/" target="_blank" rel="noopener">Visit FITZONE</a>
         </div>
-        <div class="project-preview-grid">
+        <div class="project-preview-grid single-project">
           ${projects.slice(0, 4).map((project, index) => `
             <article class="project-mini" data-project="${index}" tabindex="0" role="button" aria-label="View details for ${project.title}">
               <div class="project-thumb"></div>
@@ -198,22 +144,22 @@ function skillsTemplate() {
 }
 
 function projectsTemplate(filter = "All Projects") {
-  const filters = ["All Projects", "Web Development", "Mobile Development", "Artificial Intelligence", "UI/UX Design", "Academic Projects"];
+  const filters = ["All Projects", "Web Development"];
   const visible = filter === "All Projects" ? projects : projects.filter(project => project.category === filter);
   return `
     <div class="inner-section">
       <div class="card page-card">
         <div class="content-header">
-          <div><h2>Projects</h2><p>Selected personal and academic projects</p></div>
+          <div><h2>Projects</h2><p>My web project</p></div>
           <div class="filter-bar" role="group" aria-label="Project filters">
             ${filters.map(item => `<button class="filter-button ${item === filter ? "active" : ""}" type="button" data-filter="${item}">${item}</button>`).join("")}
           </div>
         </div>
-        <div class="project-gallery">
+        <div class="project-gallery ${visible.length === 1 ? "single-project" : ""}">
           ${visible.map(project => {
             const index = projects.indexOf(project);
             return `
-              <article class="card project-card">
+              <article class="card project-card ${visible.length === 1 ? "featured-project" : ""}">
                 <div class="project-thumb"></div>
                 <div class="project-card-body">
                   <h3>${project.title}</h3>
