@@ -413,6 +413,9 @@ body.light .card { background: var(--card); }
   transform: perspective(100px) rotateY(-8deg);
 }
 .project-thumb::after { content: "</>"; position: absolute; color: var(--text); font: 800 12px "Manrope", sans-serif; }
+.project-thumb.has-image::before, .project-thumb.has-image::after { display: none; }
+.project-thumb.has-image .project-thumbnail-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: left center; }
+.modal-project-thumb { height: 170px; margin-bottom: 16px; border-radius: 10px; }
 .project-mini:nth-child(2) .project-thumb { background: linear-gradient(135deg, rgba(6, 182, 212, 0.15), rgba(99, 102, 241, 0.22)); }
 .project-mini:nth-child(3) .project-thumb { background: linear-gradient(135deg, rgba(168, 85, 247, 0.16), rgba(99, 102, 241, 0.18)); }
 .project-mini:nth-child(4) .project-thumb { background: linear-gradient(135deg, rgba(34, 197, 94, 0.12), rgba(6, 182, 212, 0.18)); }
@@ -471,9 +474,10 @@ body.light .card { background: var(--card); }
 .project-card:hover { transform: translateY(-3px); border-color: rgba(99,102,241,.35); }
 .project-card .project-thumb { height: 128px; }
 .project-card.featured-project { display: grid; grid-template-columns: minmax(220px, 0.7fr) minmax(0, 1fr); }
-.project-card.featured-project .project-thumb { height: auto; min-height: 220px; background: linear-gradient(135deg, #102a24, #1b3d33); }
+.project-card.featured-project .project-thumb { width: 100%; min-width: 0; height: auto; min-height: 0; aspect-ratio: 16 / 9; background: #0b0f19; }
 .project-card.featured-project .project-thumb::after { content: "FITZONE"; color: #f0fdf4; font-size: 24px; letter-spacing: 0.12em; }
 .project-card.featured-project .project-card-body { align-self: center; padding: 20px; }
+.project-card.featured-project .project-thumb.has-image .project-thumbnail-image { object-fit: contain; object-position: center; }
 .project-card-body { padding: 13px; }
 .project-card-body h3 { margin: 0 0 6px; font-size: 13px; }
 .project-card-body p { min-height: 36px; margin: 0 0 9px; color: var(--muted); font-size: 10px; line-height: 1.5; }
@@ -571,7 +575,7 @@ body.light .card { background: var(--card); }
   :root { --sidebar-width: 210px; }
   .overview-grid { grid-template-columns: minmax(0, 1.3fr) minmax(250px, .7fr); }
   .project-preview-grid { grid-template-columns: repeat(3, 1fr); }
-  .project-mini:last-child { display: none; }
+  .project-mini:nth-child(4) { display: none; }
   .skill-preview-grid { gap: 5px; }
 }
 
@@ -625,7 +629,7 @@ body.light .card { background: var(--card); }
   .content-header { align-items: flex-start; flex-direction: column; gap: 10px; }
   .project-card .project-thumb { height: 150px; }
   .project-card.featured-project { display: block; }
-  .project-card.featured-project .project-thumb { height: 150px; min-height: 0; }
+  .project-card.featured-project .project-thumb { height: 150px; min-height: 0; aspect-ratio: auto; }
   .timeline-meta { flex-direction: column; }
 }
 

@@ -10,6 +10,8 @@ const projects = [
     category: "Web Development",
     description: "A gym website showcasing FITZONE's training programs, facilities, and membership information.",
     technologies: ["Web Design", "Fitness"],
+    thumbnail: "assets/images/fitzone-preview.jpeg",
+    thumbnailAlt: "Screenshot of the FITZONE website homepage",
     demo: "https://fitzone-jet.vercel.app/",
     demoLabel: "Visit Website",
     details: "A fitness website introducing FITZONE's mission, training programs, facilities, and membership options."
@@ -30,6 +32,13 @@ const sectionNames = {
 
 function projectTags(project) {
   return project.technologies.map(item => `<span class="tech-tag">${item}</span>`).join("");
+}
+
+function projectThumbnail(project, extraClass = "") {
+  const image = project.thumbnail
+    ? `<img class="project-thumbnail-image" src="${project.thumbnail}" alt="${project.thumbnailAlt}" loading="lazy">`
+    : "";
+  return `<div class="project-thumb ${image ? "has-image" : ""} ${extraClass}">${image}</div>`;
 }
 
 function overviewTemplate() {
@@ -87,7 +96,7 @@ function overviewTemplate() {
         <div class="project-preview-grid single-project">
           ${projects.slice(0, 4).map((project, index) => `
             <article class="project-mini" data-project="${index}" tabindex="0" role="button" aria-label="View details for ${project.title}">
-              <div class="project-thumb"></div>
+              ${projectThumbnail(project)}
               <div class="project-mini-copy">
                 <h4>${project.title}</h4>
                 <p>${project.description}</p>
@@ -160,7 +169,7 @@ function projectsTemplate(filter = "All Projects") {
             const index = projects.indexOf(project);
             return `
               <article class="card project-card ${visible.length === 1 ? "featured-project" : ""}">
-                <div class="project-thumb"></div>
+                ${projectThumbnail(project)}
                 <div class="project-card-body">
                   <h3>${project.title}</h3>
                   <p>${project.description}</p>
@@ -350,7 +359,7 @@ function bindDynamicEvents() {
 function openProjectModal(project) {
   if (!project) return;
   document.getElementById("modalContent").innerHTML = `
-    <div class="project-thumb" style="height:170px;border-radius:10px;margin-bottom:16px"></div>
+    ${projectThumbnail(project, "modal-project-thumb")}
     <h2 id="modalTitle">${project.title}</h2>
     <div class="tech-row">${projectTags(project)}</div>
     <p>${project.details}</p>
