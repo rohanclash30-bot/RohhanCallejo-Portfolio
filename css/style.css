@@ -423,9 +423,11 @@ body.light .card { background: var(--card); }
 .project-mini-copy h4 { margin: 0 0 3px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 10px; }
 .project-mini-copy p { margin: 0 0 5px; overflow: hidden; color: var(--muted); font-size: 7.5px; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 .project-preview-grid.single-project { grid-template-columns: minmax(0, 1fr); }
+.project-preview-grid.two-projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.project-preview-grid.two-projects .project-mini { grid-template-columns: minmax(0, 0.65fr) minmax(0, 1fr); grid-template-rows: 1fr; }
+.project-preview-grid.two-projects .project-mini-copy { display: flex; flex-direction: column; justify-content: center; padding: 10px 12px; }
 .project-preview-grid.single-project .project-mini { grid-template-columns: minmax(180px, 0.65fr) minmax(0, 1fr); grid-template-rows: 1fr; }
 .project-preview-grid.single-project .project-thumb { background: linear-gradient(135deg, #102a24, #1b3d33); }
-.project-preview-grid.single-project .project-thumb::after { content: "FITZONE"; color: #f0fdf4; font-size: 22px; letter-spacing: 0.12em; }
 .project-preview-grid.single-project .project-mini-copy { display: flex; flex-direction: column; justify-content: center; padding: 14px 18px; }
 .project-preview-grid.single-project .project-mini-copy h4 { font-size: 17px; }
 .project-preview-grid.single-project .project-mini-copy p { font-size: 10px; -webkit-line-clamp: 3; }
@@ -472,12 +474,13 @@ body.light .card { background: var(--card); }
 .filter-button.active { border-color: var(--primary); background: rgba(99,102,241,.14); color: #c7d2fe; }
 .project-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .project-gallery.single-project { grid-template-columns: minmax(0, 1fr); }
+.project-gallery.two-projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .project-card { overflow: hidden; transition: 0.18s ease; }
 .project-card:hover { transform: translateY(-3px); border-color: rgba(99,102,241,.35); }
 .project-card .project-thumb { height: 128px; }
+.project-card.two-projects .project-thumb { height: auto; aspect-ratio: 16 / 9; }
 .project-card.featured-project { display: grid; grid-template-columns: minmax(220px, 0.7fr) minmax(0, 1fr); }
 .project-card.featured-project .project-thumb { width: 100%; min-width: 0; height: auto; min-height: 0; aspect-ratio: 16 / 9; background: #0b0f19; }
-.project-card.featured-project .project-thumb::after { content: "FITZONE"; color: #f0fdf4; font-size: 24px; letter-spacing: 0.12em; }
 .project-card.featured-project .project-card-body { align-self: center; padding: 20px; }
 .project-card.featured-project .project-thumb.has-image .project-thumbnail-image { object-fit: contain; object-position: center; }
 .project-card-body { padding: 13px; }
@@ -623,12 +626,15 @@ body.light .card { background: var(--card); }
   .quick-info { grid-template-columns: repeat(4, 1fr); }
   .projects-preview { overflow: visible; }
   .project-preview-grid { height: auto; grid-template-columns: repeat(2, 1fr); }
+  .project-preview-grid.two-projects .project-mini { grid-template-columns: minmax(0, 1fr); grid-template-rows: 48% 52%; }
+  .project-preview-grid.two-projects .project-mini-copy { display: block; padding: 8px 9px; }
   .project-mini { height: 170px; }
   .project-mini:last-child { display: grid; }
   .project-preview-grid.single-project .project-mini { grid-template-columns: minmax(0, 0.7fr) minmax(0, 1fr); }
   .about-grid, .contact-grid { grid-template-columns: 1fr; }
   .skill-category-grid, .education-grid, .cert-grid, .achievement-grid { grid-template-columns: 1fr; }
   .project-gallery { grid-template-columns: 1fr; }
+  .project-gallery.two-projects { grid-template-columns: 1fr; }
   .content-header { align-items: flex-start; flex-direction: column; gap: 10px; }
   .project-card .project-thumb { height: 150px; }
   .project-card.featured-project { display: block; }
@@ -642,6 +648,7 @@ body.light .card { background: var(--card); }
   .stats-card { grid-template-columns: repeat(2, 1fr); }
   .quick-info { grid-template-columns: repeat(2, 1fr); }
   .project-preview-grid { grid-template-columns: 1fr; }
+  .project-preview-grid.two-projects { grid-template-columns: 1fr; }
   .project-mini { height: 185px; }
   .skill-preview-grid { grid-template-columns: repeat(2, 1fr); }
   .contact-form { grid-template-columns: 1fr; }

@@ -15,6 +15,17 @@ const projects = [
     demo: "https://fitzone-jet.vercel.app/",
     demoLabel: "Visit Website",
     details: "A fitness website introducing FITZONE's mission, training programs, facilities, and membership options."
+  },
+  {
+    title: "REBADULLA",
+    category: "Web Development",
+    description: "An animal care and veterinary clinic website presenting clinic information, services, pet care, and appointment requests.",
+    technologies: ["Animal Care", "Veterinary Clinic"],
+    thumbnail: "assets/images/rebadulla-preview.png",
+    thumbnailAlt: "Screenshot of the REBADULLA animal care clinic homepage",
+    demo: "https://rebadulla.vercel.app/#home",
+    demoLabel: "Visit Website",
+    details: "A website for an animal care and veterinary clinic, with information about its services, veterinarians, pet care, and appointment requests."
   }
 ];
 
@@ -62,7 +73,7 @@ function overviewTemplate() {
 
       <section class="card stats-card" aria-label="Student portfolio highlights">
         <div class="stat"><strong>Student</strong><span>Information Technology</span></div>
-        <div class="stat"><strong>1</strong><span>Web Project</span></div>
+        <div class="stat"><strong>2</strong><span>Web Projects</span></div>
         <div class="stat"><strong>Learning</strong><span>Web & App Development</span></div>
         <div class="stat"><strong>6</strong><span>Certificates & Training</span></div>
       </section>
@@ -90,10 +101,10 @@ function overviewTemplate() {
 
       <section class="card projects-preview" aria-label="Featured projects">
         <div class="section-heading">
-          <h3>Featured Project</h3>
-          <a class="text-button" href="https://fitzone-jet.vercel.app/" target="_blank" rel="noopener">Visit FITZONE</a>
+          <h3>Featured Projects</h3>
+          <button class="text-button" type="button" data-section="projects">View all</button>
         </div>
-        <div class="project-preview-grid single-project">
+        <div class="project-preview-grid ${projects.length === 1 ? "single-project" : "two-projects"}">
           ${projects.slice(0, 4).map((project, index) => `
             <article class="project-mini" data-project="${index}" tabindex="0" role="button" aria-label="View details for ${project.title}">
               ${projectThumbnail(project)}
@@ -159,16 +170,16 @@ function projectsTemplate(filter = "All Projects") {
     <div class="inner-section">
       <div class="card page-card">
         <div class="content-header">
-          <div><h2>Projects</h2><p>My web project</p></div>
+          <div><h2>Projects</h2><p>My web projects</p></div>
           <div class="filter-bar" role="group" aria-label="Project filters">
             ${filters.map(item => `<button class="filter-button ${item === filter ? "active" : ""}" type="button" data-filter="${item}">${item}</button>`).join("")}
           </div>
         </div>
-        <div class="project-gallery ${visible.length === 1 ? "single-project" : ""}">
+        <div class="project-gallery ${visible.length === 1 ? "single-project" : visible.length === 2 ? "two-projects" : ""}">
           ${visible.map(project => {
             const index = projects.indexOf(project);
             return `
-              <article class="card project-card ${visible.length === 1 ? "featured-project" : ""}">
+              <article class="card project-card ${visible.length === 1 ? "featured-project" : visible.length === 2 ? "two-projects" : ""}">
                 ${projectThumbnail(project)}
                 <div class="project-card-body">
                   <h3>${project.title}</h3>
@@ -280,7 +291,7 @@ function achievementsTemplate() {
   return `
     <div class="inner-section"><div class="card page-card">
       <div class="content-header"><div><h2>Achievements & Learning</h2><p>A few things I've been working on</p></div></div>
-      <article class="card detail-card"><h3>Learning Through Projects</h3><span class="muted">Web development practice</span><p>I'm practicing by working on basic web projects like FITZONE. I also attend seminars and training as I continue learning.</p></article>
+      <article class="card detail-card"><h3>Learning Through Projects</h3><span class="muted">Web development practice</span><p>I'm practicing by working on basic web projects like FITZONE and REBADULLA. I also attend seminars and training as I continue learning.</p></article>
     </div></div>`;
 }
 

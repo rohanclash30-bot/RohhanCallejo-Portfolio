@@ -17,10 +17,14 @@ Information Technology studies
 Saint Anthony's College
 Currently studying
 
-PROJECT
+PROJECTS
 FITZONE — A gym website project showcasing training programs, facilities, and
 membership information.
 Live site: https://fitzone-jet.vercel.app/
+
+REBADULLA — An animal care and veterinary clinic website presenting clinic
+information, services, pet care, and appointment requests.
+Live site: https://rebadulla.vercel.app/#home
 
 LEARNING AND PRACTICE
 I am learning programming, web development, and application basics through study
